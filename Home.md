@@ -1,6 +1,9 @@
 # Senac Airlines
-   **Senac Airlines** é um Sistema Gerenciador de um Aeroporto (fictício) desenvolvido em **Java**.
-     A plataforma pode realizar cadastros de novas **Linhas Aéreas**, **aviões**, **passageiros**, **bagagens** e **destinos** através da coleta de uma série de dados.
+**Introdução:**
+
+   **Senac Airlines** é um Sistema Gerenciador de Aeroporto e viagens desenvolvido em **Java** como Trabalho Final para  a disciplina de **Algoritmos e Programação II**.
+     
+A plataforma pode realizar cadastros de novas **Linhas Aéreas**, **aviões**, **passageiros**, **bagagens** e **destinos** através da coleta de uma série de dados.
      Após os cadastros, através de um gerenciador, é possível:
      
      - Acompanhar em tempo real a situação dos Vôos;
